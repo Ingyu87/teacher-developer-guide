@@ -1,0 +1,4 @@
+interface:
+  display_name: "교사 개발자 안내서"
+  short_description: "교육용 웹앱을 기획하고 개발부터 학교 사용과 종료까지 검토합니다"
+  default_prompt: "$teacher-developer-guide 기준으로 이 웹앱의 개발과 운영을 검토해 줘."
